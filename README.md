@@ -15,3 +15,7 @@
 <p align="center">
   <img src="divider.gif" width="1000">
 </p>
+
+<p align="center">
+  <img src="divider.gif" width="1000">
+</p>
