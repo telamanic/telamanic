@@ -9,6 +9,9 @@
 ---
 
 <p align="center">
-  <img src="divider.gif" width="1000">
+  <img src="Untitled63_20261229232555.png" width="1000">
 </p>
 
+<p align="center">
+  <img src="divider.gif" width="1000">
+</p>
