@@ -7,4 +7,4 @@
 </p>
 
 <p align="center">
-  # **HELLLOOOOO MY NAME IS JIRO/REI**
+  
