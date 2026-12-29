@@ -7,6 +7,7 @@
 </p>
 
 ---
+
 | "BASIC INFO ABOUT ME" | 
 | :---: | :---: | :---: |
 | NAME | JIROU/JIRO/REI|
