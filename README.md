@@ -6,4 +6,5 @@
   <img src="Untitled62_20261229221907.png" width="1000">
 </p>
 
-#WAVES HIHIHIOO
+<p align="center">
+  # **HELLLOOOOO MY NAME IS JIRO/REI**
