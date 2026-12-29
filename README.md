@@ -7,3 +7,10 @@
 </p>
 
 ---
+| "BASIC INFO ABOUT ME" | 
+| :---: | :---: | :---: |
+| NAME | JIROU/JIRO/REI|
+| PRONOUNS | SHE/THEY |
+| AGE | 15 / minor |
+
+
